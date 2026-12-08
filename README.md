@@ -42,10 +42,14 @@ Me especializo en **Next.js**, **React**, **PHP** y **Django**, e integro **Inte
 
 <br/>
 
-**🎵 Música**
+**🎵 Escuchando ahora**
 
 <a href="https://open.spotify.com/user/21lonbvowd42aykso6kvlzdqq" target="_blank">
   <img src="https://img.shields.io/badge/Spotify-Bocchi%20Scummy-1DB954?style=for-the-badge&logo=spotify&logoColor=white" />
+</a>
+
+<a href="https://novatorem-tawny-kappa.vercel.app/redirect" target="_blank">
+  <img src="https://novatorem-tawny-kappa.vercel.app/" width="300" alt="Spotify Now Playing" />
 </a>
 
 </td>
