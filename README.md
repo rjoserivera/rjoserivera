@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hi%2C%20I'm%20Jose%20Eliecer%20Rivera%20Perez%20👋&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Dev%20%7C%20AI%20Builder%20%7C%20Región%20de%20Ñuble%2C%20Chile%20🇨🇱&descAlignY=58&descSize=17&descColor=d8b4fe" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hi%2C%20I'm%20Jose%20Eliecer%20Rivera%20Perez%20👋&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Dev%20%7C%20AI%20Builder%20%7C%20%C3%91uble%20%26%20Calama%2C%20Antofagasta%20%F0%9F%87%A8%F0%9F%87%B1&descAlignY=58&descSize=17&descColor=d8b4fe" />
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=D8B4FE&center=true&vCenter=true&width=520&height=40&lines=Next.js+%7C+React+%7C+Django+%7C+TypeScript;Integrando+LLMs+y+Agentes+de+IA;Construyendo+soluciones+reales+desde+Chile" alt="Typing SVG" />
@@ -22,17 +22,16 @@
 <tr>
 <td valign="top" width="60%">
 
-Soy un desarrollador Full Stack apasionado por construir productos web que resuelven problemas reales. Trabajo con clientes que quieren llevar su negocio al mundo digital, y también participo en **hackathones** donde aprendo y construyo bajo presión.
+Soy un desarrollador Full Stack apasionado por construir productos web que resuelven problemas reales. Titulado de **Analista Programador** y estudiante de **Ingeniería en Informática**, trabajo con clientes que quieren llevar su negocio al mundo digital.
 
-Me especializo en **Next.js**, **React** y **Django**, e integro **Inteligencia Artificial** cuando el problema lo pide.
+Me especializo en **Next.js**, **React**, **PHP** y **Django**, e integro **Inteligencia Artificial** cuando el problema lo pide.
 
 - 🔍 En búsqueda del siguiente proyecto
-- Participé en **Zero to Agent** (Vercel Hackathon, Abr 2026) con HR Copilot Chile
-- 🤖 Integrando **LLMs (Claude / OpenAI)** en proyectos reales
+- 🤖 Integrando **LLMs (Claude / OpenAI)** y **MCP** en proyectos reales
 - 🌱 Aprendiendo → Agentes autónomos · Arquitecturas escalables
 - 💬 Pregúntame sobre **Next.js, Django, PHP o IA aplicada**
 - 📫 Escríbeme a **rjoseeliecer@gmail.com**
-- 📍 Región de Ñuble, Chile 🇨🇱
+- 📍 Región de Ñuble · Calama, Región de Antofagasta, Chile 🇨🇱
 
 ![Experiencia](https://img.shields.io/badge/Desarrollando%20desde-2022-7c3aed?style=flat-square&logo=code&logoColor=white)
 
@@ -43,14 +42,10 @@ Me especializo en **Next.js**, **React** y **Django**, e integro **Inteligencia 
 
 <br/>
 
-**🎵 Escuchando ahora**
+**🎵 Música**
 
 <a href="https://open.spotify.com/user/21lonbvowd42aykso6kvlzdqq" target="_blank">
   <img src="https://img.shields.io/badge/Spotify-Bocchi%20Scummy-1DB954?style=for-the-badge&logo=spotify&logoColor=white" />
-</a>
-
-<a href="https://novatorem-tawny-kappa.vercel.app/redirect" target="_blank">
-  <img src="https://novatorem-tawny-kappa.vercel.app/" width="300" alt="Spotify Now Playing" />
 </a>
 
 </td>
@@ -92,23 +87,28 @@ Me especializo en **Next.js**, **React** y **Django**, e integro **Inteligencia 
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next JS](https://img.shields.io/badge/Next.js-black.svg?style=for-the-badge&logo=next.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8.svg?style=for-the-badge&logo=pwa&logoColor=white)
 
 **Backend**
 
+![PHP MVC](https://img.shields.io/badge/PHP_MVC-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000.svg?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 **Database**
 
@@ -126,6 +126,7 @@ Me especializo en **Next.js**, **React** y **Django**, e integro **Inteligencia 
 
 ![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-181717?style=for-the-badge&logo=anthropic&logoColor=white)
 
 **Version Control & CI/CD**
 
@@ -134,7 +135,7 @@ Me especializo en **Next.js**, **React** y **Django**, e integro **Inteligencia 
 
 **IDEs & Tools**
 
-![Antigravity](https://img.shields.io/badge/Antigravity-%234285F4.svg?style=for-the-badge&logo=deepmind&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-%234285F4.svg?style=for-the-badge&logo=google&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
@@ -145,18 +146,9 @@ Me especializo en **Next.js**, **React** y **Django**, e integro **Inteligencia 
 ![Pentaho](https://img.shields.io/badge/Pentaho-FF6D00?style=for-the-badge&logo=hitachi&logoColor=white)
 ![MySQL Workbench](https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-F37623?style=for-the-badge&logo=xampp&logoColor=white)
+![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![v0](https://img.shields.io/badge/v0-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
----
-
-## Hackathones
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=f59e0b&height=4&section=header"/>
-
-| Evento | Organizador | Fecha | Proyecto | Track |
-|:---|:---:|:---:|:---:|:---:|
-| **Zero to Agent** | Vercel | Abr 2026 | [HR Copilot Chile](https://hr-chile.vercel.app) | v0 + MCPs |
 
 ---
 
@@ -167,7 +159,7 @@ Me especializo en **Next.js**, **React** y **Django**, e integro **Inteligencia 
 | Idioma | Nivel |
 |:---|:---:|
 | 🇨🇱 Español | Nativo |
-| 🇺🇸 Inglés | Básico / Lectura técnica |
+| 🇺🇸 Inglés | A2 (INACAP) · Cursando inglés habilitante |
 | 🇯🇵 Japonés | Comprensión auditiva |
 
 ---
@@ -207,18 +199,6 @@ Plataforma comunitaria y PWA para coleccionistas chilenos de figuras vintage y j
 <tr>
 <td valign="top" width="50%" align="center">
 
-### HR Copilot Chile
-**Desarrollo completo**
-
-Asistente de RR. HH. con IA para consultas sobre el contexto laboral chileno.
-
-![Next.js](https://img.shields.io/badge/Next.js-black.svg?style=for-the-badge&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=claude&logoColor=white)
-
-[Ver sitio](https://hr-chile.vercel.app)
-
-</td>
-<td valign="top" width="50%" align="center">
-
 ### Kreative · Perfiles Web
 **Contribución técnica**
 
@@ -229,8 +209,6 @@ Correcciones de frontend y mejoras en los flujos de perfiles y onboarding.
 [Ver sitio](https://kreative.alphadocere.cl/) · [Ver código](https://github.com/manosYaEducation/Gen10_Perfiles_web)
 
 </td>
-</tr>
-<tr>
 <td valign="top" width="50%" align="center">
 
 ### Wiki Kreative
@@ -243,6 +221,8 @@ Correcciones y funcionalidades en publicaciones, filtros, rutas, roles y autenti
 [Ver sitio](https://wiki.alphadocere.cl/frontend/) · [Ver código](https://github.com/manosYaEducation/wiki-kreative-gen15.5)
 
 </td>
+</tr>
+<tr>
 <td valign="top" width="50%" align="center">
 
 ### Sistema Auth Alpha Docere
@@ -253,6 +233,16 @@ Integración de registro, acceso, protección de rutas y verificación por corre
 ![JWT](https://img.shields.io/badge/JWT-000000.svg?style=for-the-badge&logo=jsonwebtokens&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Email](https://img.shields.io/badge/Email-EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
 [Ver sitio](https://systemauth.alphadocere.cl/) · [Ver código](https://github.com/manosYaEducation/jwt-mail-qr)
+
+</td>
+<td valign="top" width="50%" align="center">
+
+### OB Care
+**Desarrollo completo**
+
+Sistema de gestión obstétrica desarrollado con Django.
+
+![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 </td>
 </tr>
@@ -275,7 +265,7 @@ Integración de registro, acceso, protección de rutas y verificación por corre
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=4000&pause=1500&color=D8B4FE&center=true&vCenter=true&width=650&height=40&lines=C%C3%B3digo+limpio%2C+soluciones+reales.;Primero+hazlo+funcionar%2C+luego+hazlo+elegante.;Cada+bug+resuelto+es+una+lecci%C3%B3n+aprendida.;Construyendo+con+prop%C3%B3sito%2C+un+commit+a+la+vez." alt="Frases dev" />
 
 </div>
 
