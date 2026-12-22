@@ -12,6 +12,7 @@
   <a href="#-sobre-mí"><img src="https://img.shields.io/badge/Sobre%20m%C3%AD-141230?style=flat-square&labelColor=0b0a1a&color=9b7bff" alt="Sobre mí" /></a>
   <a href="#-stack-tecnológico-completo"><img src="https://img.shields.io/badge/Stack%20Completo-141230?style=flat-square&labelColor=0b0a1a&color=38bdf8" alt="Stack Completo" /></a>
   <a href="#-proyectos-destacados"><img src="https://img.shields.io/badge/Proyectos-141230?style=flat-square&labelColor=0b0a1a&color=4ade80" alt="Proyectos" /></a>
+  <a href="#-ai-agent-skills"><img src="https://img.shields.io/badge/AI%20Skills-141230?style=flat-square&labelColor=0b0a1a&color=f472b6" alt="AI Agent Skills" /></a>
   <a href="#-trayectoria-y-certificados"><img src="https://img.shields.io/badge/Trayectoria%20%26%20T%C3%ADtulos-141230?style=flat-square&labelColor=0b0a1a&color=fbbf24" alt="Trayectoria y Títulos" /></a>
   <a href="#-estadísticas-y-actividad"><img src="https://img.shields.io/badge/GitHub%20Stats-141230?style=flat-square&labelColor=0b0a1a&color=c4b2ff" alt="Estadísticas" /></a>
 </p>
@@ -61,22 +62,10 @@ Soy desarrollador **Full Stack** titulado de **TNS Analista Programador** (INACA
 - 🧭 **Disponibilidad**: Presencial o traslado entre Antofagasta y Ñuble · Remoto
 - 📫 **Contacto**: **rjoseeliecer@gmail.com**
 
-<br/>
-
-```ts
-const rjoserivera = {
-  rol: "Full Stack Developer & AI Builder",
-  traits: ["desarrollador", "fullstack", "creador", "soporte"],
-  stackPrincipal: ["Next.js", "React", "SvelteKit", "TypeScript", "Python", "PHP"],
-  enfoqueActual: ["AI Agents", "SaaS & PWAs", "Data Dashboards"],
-  idiomas: { es: "Nativo", en: "A2 · Técnico", ja: "Comprensión auditiva" }
-};
-```
-
 </td>
 <td valign="top" align="center" width="40%">
 
-<img src="https://raw.githubusercontent.com/rjoserivera/rjoserivera/main/descarga.gif" width="300" alt="Animación de perfil" />
+<img src="https://raw.githubusercontent.com/rjoserivera/rjoserivera/main/descarga.gif" width="280" alt="Animación de perfil" />
 
 <br/><br/>
 
@@ -89,12 +78,22 @@ const rjoserivera = {
 <br/>
 
 <a href="https://novatorem-tawny-kappa.vercel.app/redirect" target="_blank">
-  <img src="https://novatorem-tawny-kappa.vercel.app/" width="300" alt="Spotify Now Playing" />
+  <img src="https://novatorem-tawny-kappa.vercel.app/" width="280" alt="Spotify Now Playing" />
 </a>
 
 </td>
 </tr>
 </table>
+
+```ts
+const rjoserivera = {
+  rol: "Full Stack Developer & AI Builder",
+  traits: ["desarrollador", "fullstack", "creador", "soporte"],
+  stackPrincipal: ["Next.js", "React", "SvelteKit", "TypeScript", "Python", "PHP"],
+  enfoqueActual: ["Sistema de Atención", "AI Agents", "SaaS & PWAs", "Data Dashboards"],
+  idiomas: { es: "Nativo", en: "A2 · Técnico", ja: "Comprensión auditiva" }
+};
+```
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0a1a,50:38bdf8,100:0b0a1a&height=3&section=header" alt="" />
 
@@ -124,6 +123,24 @@ const rjoserivera = {
 <tr>
 <td valign="top" width="50%" align="center">
 
+### 📅 Sistema de Atención
+<sub><b>🟢 En desarrollo actual · Colaboración en equipo</b></sub>
+
+Sistema de agendamiento de citas en línea sin choques de horario, con panel en tiempo real, autenticación y recordatorios automáticos multicanal.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square)
+![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
+
+<br/>
+
+[💻 Ver código](https://github.com/rjoserivera/Sistema_Atencion)
+
+</td>
+<td valign="top" width="50%" align="center">
+
 ### 🌌 Portafolio v2
 <sub><b>Proyecto personal · Producción</b></sub>
 
@@ -138,24 +155,6 @@ Sitio personal estático con tema día/noche adaptable (*Daylight & Starlight*),
 <br/>
 
 [🌐 Ver sitio](https://portfolio-page-for-ui-developer-rjoseriveras-projects.vercel.app/) · [💻 Ver código](https://github.com/rjoserivera/Portafolio-v2)
-
-</td>
-<td valign="top" width="50%" align="center">
-
-### 🇨🇱 HR Copilot Chile
-<sub><b>Hackathon Zero to Agent · Vercel</b></sub>
-
-Asistente de Recursos Humanos con IA especializado en el contexto laboral chileno, análisis de PDF y respuestas estructuradas con validación de esquemas.
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=claude&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
-![Vercel AI SDK](https://img.shields.io/badge/AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white)
-
-<br/>
-
-[🌐 Ver sitio](https://hr-chile.vercel.app) · [💻 Ver código](https://github.com/rjoserivera/HR-Copilot-Chile)
 
 </td>
 </tr>
@@ -197,76 +196,67 @@ Plataforma comunitaria y PWA con estética *Dark-Fantasy & Steampunk* para colec
 </td>
 </tr>
 <tr>
-<td valign="top" width="50%" align="center">
+<td colspan="2" valign="top" align="center">
 
-### 📅 Sistema de Atención
-<sub><b>Colaboración · En desarrollo</b></sub>
+### 🇨🇱 HR Copilot Chile
+<sub><b>Hackathon Zero to Agent · Vercel</b></sub>
 
-Sistema de agendamiento de citas en línea sin choques de horario, con panel en tiempo real, autenticación y recordatorios automáticos multicanal.
+Asistente de Recursos Humanos con IA especializado en el contexto laboral chileno, análisis de PDF y respuestas estructuradas con validación de esquemas.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square)
-![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
+![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=claude&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
+![Vercel AI SDK](https://img.shields.io/badge/AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white)
 
 <br/>
 
-[💻 Ver código](https://github.com/rjoserivera/Sistema_Atencion)
-
-</td>
-<td valign="top" width="50%" align="center">
-
-### 🏥 OB Care
-<sub><b>Desarrollo completo · Gestión obstétrica</b></sub>
-
-Sistema clínico modular con Django 5.2, alertas por Telegram Bot, pruebas automatizadas con Pytest y simulación de carga concurrente con Locust.
-
-![Django 5.2](https://img.shields.io/badge/Django_5.2-092E20?style=flat-square&logo=django&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MySQL 8](https://img.shields.io/badge/MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-
-<br/>
-
-[💻 Ver código](https://github.com/rjoserivera/OB_Care_Sistema_de_Gestion_Obstetrica)
+[🌐 Ver sitio](https://hr-chile.vercel.app) · [💻 Ver código](https://github.com/rjoserivera/HR-Copilot-Chile)
 
 </td>
 </tr>
+</table>
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0a1a,50:f472b6,100:0b0a1a&height=3&section=header" alt="" />
+
+## 🤖 AI Agent Skills
+
+> *Skills* independientes y **zero-dependency** diseñados para potenciar agentes de IA (**Antigravity**, **Claude Code**, **Gemini CLI**, **Codex** y **Cursor**) mediante REST APIs.
+
+<div align="center">
+<table>
 <tr>
 <td valign="top" width="50%" align="center">
 
-### 🤖 Trello Flow & Miro Flow
-<sub><b>AI Agent Skills · Zero-Dependency</b></sub>
+### 📋 Trello-Flow
+<sub><b>Skill · Zero-Dependency · Trello REST API v1</b></sub>
 
-Skills portables para agentes de IA (Antigravity, Claude Code, Gemini CLI, Codex y Cursor) que gestionan tableros, diagramas de flujo, modelos ER y notas vía REST APIs.
+Skill portable para gestionar tableros de **Trello** directamente desde un agente de IA: organiza notas, documentación, checklists y roadmaps.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Trello API](https://img.shields.io/badge/Trello_REST_v1-0052CC?style=flat-square&logo=trello&logoColor=white)
-![Miro API](https://img.shields.io/badge/Miro_REST_v2-FFD02F?style=flat-square&logo=miro&logoColor=black)
-![AI Skills](https://img.shields.io/badge/Agent_Skills-9B7BFF?style=flat-square)
+![Agent Skill](https://img.shields.io/badge/AI_Agent_Skill-9B7BFF?style=flat-square)
 
 <br/>
 
-[📋 Trello-Flow](https://github.com/rjoserivera/Trello-Flow) · [🎨 Miro-Flow](https://github.com/rjoserivera/Miro-Flow)
+[📋 Ver repositorio Trello-Flow](https://github.com/rjoserivera/Trello-Flow)
 
 </td>
 <td valign="top" width="50%" align="center">
 
-### 🌺 Stella Rikka v1.6
-<sub><b>Suite local · Escritorio & Web</b></sub>
+### 🎨 Miro-Flow
+<sub><b>Skill · Zero-Dependency · Miro REST API v2</b></sub>
 
-Suite personal de ingeniería de software, diseño y gestión de proyectos empaquetada para Windows con servidor Flask, bandeja del sistema e instalador.
+Skill portable para gestionar tableros de **Miro** desde texto o contexto de conversación: notas adhesivas, diagramas de flujo, arquitectura y modelos ER.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask_3-000000?style=flat-square&logo=flask&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Inno Setup](https://img.shields.io/badge/Inno_Setup-336699?style=flat-square)
+![Miro API](https://img.shields.io/badge/Miro_REST_v2-FFD02F?style=flat-square&logo=miro&logoColor=black)
+![Agent Skill](https://img.shields.io/badge/AI_Agent_Skill-9B7BFF?style=flat-square)
 
 <br/>
 
-[💻 Ver código](https://github.com/rjoserivera/Stella_Rikka)
+[🎨 Ver repositorio Miro-Flow](https://github.com/rjoserivera/Miro-Flow)
 
 </td>
 </tr>
@@ -344,7 +334,7 @@ Suite personal de ingeniería de software, diseño y gestión de proyectos empaq
 <div align="center">
 
 <p>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rjoserivera&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0a1a&title_color=b9a3ff&icon_color=9b7bff&text_color=f3f0ff&border_color=302b63&border_radius=10" alt="Estadísticas de GitHub de rjoserivera" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rjoserivera&show_icons=true&bg_color=0b0a1a&title_color=b9a3ff&icon_color=9b7bff&text_color=f3f0ff&border_color=302b63&border_radius=10" alt="Estadísticas de GitHub de rjoserivera" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rjoserivera&layout=compact&langs_count=8&bg_color=0b0a1a&title_color=b9a3ff&text_color=f3f0ff&border_color=302b63&border_radius=10" alt="Lenguajes más usados por rjoserivera" />
 </p>
 
