@@ -123,44 +123,6 @@ const rjoserivera = {
 <tr>
 <td valign="top" width="50%" align="center">
 
-### 📅 Sistema de Atención
-<sub><b>🟢 En desarrollo actual · Colaboración en equipo</b></sub>
-
-Sistema de agendamiento de citas en línea sin choques de horario, con panel en tiempo real, autenticación y recordatorios automáticos multicanal.
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square)
-![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
-
-<br/>
-
-[💻 Ver código](https://github.com/rjoserivera/Sistema_Atencion)
-
-</td>
-<td valign="top" width="50%" align="center">
-
-### 🌌 Portafolio v2
-<sub><b>Proyecto personal · Producción</b></sub>
-
-Sitio personal estático con tema día/noche adaptable (*Daylight & Starlight*), animación de partículas en canvas, trayectoria, certificados oficiales en PDF y descarga de CV.
-
-![SvelteKit](https://img.shields.io/badge/SvelteKit_3-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Svelte 5](https://img.shields.io/badge/Svelte_5-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-<br/>
-
-[🌐 Ver sitio](https://portfolio-page-for-ui-developer-rjoseriveras-projects.vercel.app/) · [💻 Ver código](https://github.com/rjoserivera/Portafolio-v2)
-
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%" align="center">
-
 ### 🌿 Kreative Vit
 <sub><b>Desarrollo completo · Alpha Docere</b></sub>
 
@@ -196,7 +158,61 @@ Plataforma comunitaria y PWA con estética *Dark-Fantasy & Steampunk* para colec
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top" align="center">
+<td valign="top" width="50%" align="center">
+
+### 🌌 Portafolio v2
+<sub><b>Proyecto personal · Producción</b></sub>
+
+Sitio personal estático con tema día/noche adaptable (*Daylight & Starlight*), animación de partículas en canvas, trayectoria, certificados oficiales en PDF y descarga de CV.
+
+![SvelteKit](https://img.shields.io/badge/SvelteKit_3-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+![Svelte 5](https://img.shields.io/badge/Svelte_5-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+<br/>
+
+[🌐 Ver sitio](https://portfolio-page-for-ui-developer-rjoseriveras-projects.vercel.app/) · [💻 Ver código](https://github.com/rjoserivera/Portafolio-v2)
+
+</td>
+<td valign="top" width="50%" align="center">
+
+### 🌐 Kreative · Perfiles Web
+<sub><b>Contribución técnica · Alpha Docere</b></sub>
+
+Sitio institucional y plataforma de perfiles de Kreative con mejoras de frontend, flujos de perfiles y onboarding.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+<br/>
+
+[🌐 Ver sitio](https://kreative.alphadocere.cl/) · [💻 Ver código](https://github.com/manosYaEducation/Gen10_Perfiles_web)
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%" align="center">
+
+### 📚 Wiki Kreative
+<sub><b>Contribución técnica · Alpha Docere</b></sub>
+
+Wiki interna para onboarding y gestión de conocimiento con publicaciones, filtros, rutas, roles y autenticación JWT.
+
+![PHP MVC](https://img.shields.io/badge/PHP_MVC-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+<br/>
+
+[🌐 Ver sitio](https://wiki.alphadocere.cl/frontend/) · [💻 Ver código](https://github.com/manosYaEducation/wiki-kreative-gen15.5)
+
+</td>
+<td valign="top" width="50%" align="center">
 
 ### 🇨🇱 HR Copilot Chile
 <sub><b>Hackathon Zero to Agent · Vercel</b></sub>
@@ -212,6 +228,33 @@ Asistente de Recursos Humanos con IA especializado en el contexto laboral chilen
 <br/>
 
 [🌐 Ver sitio](https://hr-chile.vercel.app) · [💻 Ver código](https://github.com/rjoserivera/HR-Copilot-Chile)
+
+</td>
+</tr>
+</table>
+</div>
+
+### 🚧 Trabajando actualmente
+
+<div align="center">
+<table>
+<tr>
+<td align="center">
+
+### 📅 Sistema de Atención
+<sub><b>🟢 En desarrollo · Colaboración en equipo</b></sub>
+
+Sistema de agendamiento de citas en línea sin choques de horario, con panel en tiempo real, autenticación y recordatorios automáticos multicanal.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square)
+![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
+
+<br/>
+
+[💻 Ver código](https://github.com/rjoserivera/Sistema_Atencion)
 
 </td>
 </tr>
@@ -271,8 +314,6 @@ Skill portable para gestionar tableros de **Miro** desde texto o contexto de con
 | :--- | :---: | :--- | :--- | :---: |
 | **Dashboard Compras MOP** | Data Science | Tablero interactivo de compras públicas (Mercado Público) cruzado con ejecución presupuestaria MOP y MINVU/SERVIU | `Streamlit` `Plotly` `Pandas` `PyArrow` `SciPy` | [Código](https://github.com/rjoserivera/Dashboard_compras_MOP-) |
 | **Sistema de Inventario IA** | Full Stack + IA | Gestión de inventario, POS e importación con agentes IA multimodelo | `Next.js` `Supabase` `Gemini` `OpenAI` `Zod` `XLSX` | [Código](https://github.com/rjoserivera/Agente_inventario_sistema) |
-| **Kreative · Perfiles Web** | Contribución | Correcciones de frontend y mejoras en flujos de perfiles y onboarding | `JavaScript` `PHP` `MySQL` `Bootstrap` | [Sitio](https://kreative.alphadocere.cl/) · [Código](https://github.com/manosYaEducation/Gen10_Perfiles_web) |
-| **Wiki Kreative** | Contribución | Publicaciones, filtros, rutas, roles y autenticación JWT para onboarding | `PHP MVC` `JavaScript` `MySQL` `JWT` | [Sitio](https://wiki.alphadocere.cl/frontend/) · [Código](https://github.com/manosYaEducation/wiki-kreative-gen15.5) |
 | **Sistema Auth Alpha Docere** | Contribución | Registro, acceso, protección de rutas, verificación por correo y códigos QR | `JWT` `PHP` `Email` `MySQL` | [Sitio](https://systemauth.alphadocere.cl/) · [Código](https://github.com/manosYaEducation/jwt-mail-qr) |
 | **Libro de Reclamos** | Académico | Aplicación web con Django y MySQL | `Django 5.2` `Python` `PyMySQL` | [Código](https://github.com/rjoserivera/libroReclamos) |
 
